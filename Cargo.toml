@@ -1,0 +1,10 @@
+[package]
+name = "arke-index-probe"
+version = "0.14.1"
+edition = "2021"
+description = "Non-blocking Rust directory snapshot and Quick Look classifier inspired by koimsurai/arke"
+license = "AGPL-3.0-only"
+
+[[bin]]
+name = "arke-index-probe"
+path = "src/main.rs"
